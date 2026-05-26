@@ -33,9 +33,7 @@ Passionate Computer Science student focused on building strong programming funda
 
 ---
 
-## 📊 GitHub Activity Graph
-![GitHub Activity Graph](https://github-readme-activity-graph.cyclic.app/graph?username=sadiaatanha&theme=github-compact)
-
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sadiaatanha&theme=react-dark)
 ---
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sadiaatanha&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
